@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "status": "reference_only",
+  "note": "人工建议初值，不是当前实际 BIP API 数值；非执行配置。RGB 为 0-255 界面输入参考，不直接换算 API 色彩空间。塑料 IOR 初值可从 1.5 试起。LED 默认不发光。",
+  "materials": [
+    {
+      "id": "PCB_SolderMask_Green",
+      "role": "正反面阻焊",
+      "type": "塑料",
+      "rgb255": [
+        40,
+        84,
+        61
+      ],
+      "roughness": 0.35,
+      "ior": null
+    },
+    {
+      "id": "PCB_FR4",
+      "role": "裸露板边",
+      "type": "基材近似",
+      "rgb255": null,
+      "roughness": null,
+      "ior": null
+    },
+    {
+      "id": "PCB_Silk_White",
+      "role": "白色丝印",
+      "type": "漫反射",
+      "rgb255": [
+        237,
+        237,
+        223
+      ],
+      "roughness": null,
+      "ior": null
+    },
+    {
+      "id": "PCB_Pad_Tin",
+      "role": "喷锡焊盘",
+      "type": "金属",
+      "rgb255": [
+        191,
+        193,
+        197
+      ],
+      "roughness": 0.25,
+      "ior": null
+    },
+    {
+      "id": "Metal_Solder",
+      "role": "焊锡",
+      "type": "金属",
+      "rgb255": [
+        191,
+        193,
+        197
+      ],
+      "roughness": 0.25,
+      "ior": null
+    },
+    {
+      "id": "Metal_Tin",
+      "role": "镀锡引脚",
+      "type": "金属",
+      "rgb255": [
+        194,
+        196,
+        199
+      ],
+      "roughness": 0.2,
+      "ior": null
+    },
+    {
+      "id": "IC_Body",
+      "role": "IC、LDO 封装",
+      "type": "塑料",
+      "rgb255": [
+        37,
+        37,
+        37
+      ],
+      "roughness": 0.4,
+      "ior": null
+    },
+    {
+      "id": "Resistor_Body",
+      "role": "电阻本体",
+      "type": "塑料近似",
+      "rgb255": [
+        41,
+        41,
+        41
+      ],
+      "roughness": 0.35,
+      "ior": null
+    },
+    {
+      "id": "MLCC_Body",
+      "role": "贴片陶瓷电容",
+      "type": "陶瓷外观",
+      "rgb255": [
+        185,
+        160,
+        128
+      ],
+      "roughness": 0.35,
+      "ior": null
+    },
+    {
+      "id": "Cap_Sleeve",
+      "role": "电解电容绝缘套",
+      "type": "塑料",
+      "rgb255": [
+        36,
+        38,
+        40
+      ],
+      "roughness": 0.35,
+      "ior": null
+    },
+    {
+      "id": "Cap_Aluminum",
+      "role": "电解电容顶部",
+      "type": "金属",
+      "rgb255": [
+        196,
+        196,
+        196
+      ],
+      "roughness": 0.25,
+      "ior": null
+    },
+    {
+      "id": "Cap_Rubber",
+      "role": "电解电容底座",
+      "type": "橡胶",
+      "rgb255": null,
+      "roughness": null,
+      "ior": null
+    },
+    {
+      "id": "Crystal_Case",
+      "role": "晶振壳",
+      "type": "金属",
+      "rgb255": [
+        204,
+        204,
+        204
+      ],
+      "roughness": 0.22,
+      "ior": null
+    },
+    {
+      "id": "USB_Case",
+      "role": "USB 外壳",
+      "type": "金属",
+      "rgb255": [
+        184,
+        184,
+        184
+      ],
+      "roughness": 0.25,
+      "ior": null
+    },
+    {
+      "id": "Conn_Black",
+      "role": "黑连接器",
+      "type": "塑料",
+      "rgb255": [
+        32,
+        32,
+        32
+      ],
+      "roughness": 0.35,
+      "ior": null
+    },
+    {
+      "id": "Conn_White",
+      "role": "白连接器",
+      "type": "塑料",
+      "rgb255": [
+        232,
+        229,
+        223
+      ],
+      "roughness": 0.3,
+      "ior": null
+    },
+    {
+      "id": "Switch_Body",
+      "role": "开关本体",
+      "type": "塑料",
+      "rgb255": [
+        37,
+        37,
+        37
+      ],
+      "roughness": 0.35,
+      "ior": null
+    },
+    {
+      "id": "LCD_Frame",
+      "role": "LCD 边框",
+      "type": "塑料",
+      "rgb255": [
+        34,
+        34,
+        34
+      ],
+      "roughness": 0.35,
+      "ior": null
+    },
+    {
+      "id": "LCD_Screen",
+      "role": "LCD 显示面",
+      "type": "取决于实物",
+      "rgb255": null,
+      "roughness": null,
+      "ior": null
+    },
+    {
+      "id": "LED_Clear",
+      "role": "无色透明 LED 灯罩",
+      "type": "透明树脂近似",
+      "rgb255": null,
+      "roughness": 0.15,
+      "ior": 1.5
+    },
+    {
+      "id": "Diode_Body",
+      "role": "D1 二极管",
+      "type": "依据实际型号",
+      "rgb255": null,
+      "roughness": null,
+      "ior": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "TEMPLATE",
+  "label": "新板模板（复制后改 ID 和文件夹名）",
+  "scope_path": [],
+  "original_bip": "",
+  "project_specific_operations": false,
+  "note": "先执行全场景扫描，填写实际模型路径和原始 BIP，再按需配置 assignments.json。"
+}

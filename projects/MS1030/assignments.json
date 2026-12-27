@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "rules": [],
+  "note": "默认没有写入规则。按 PCB_MAINTENANCE.md 使用审计报告坐标、当前材质、fingerprint 和目标基准材质。"
+}

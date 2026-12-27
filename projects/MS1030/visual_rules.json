@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "profile": "ultrasonic PCB: visual pilot, provisional roles",
+  "scope_path": [
+    "lux_root",
+    "Default",
+    "超声波流量计"
+  ],
+  "baseline_project_file": "E:\\work\\keyshot\\超声波流量计\\超声波流量计.bip",
+  "size_abs_tolerance": 0.0005,
+  "size_rel_tolerance": 0.002,
+  "appearance_groups": [
+    {
+      "id": "lcd_pcb",
+      "label": "LCD 模块绿色板体",
+      "enabled": true,
+      "anchor_material": "core",
+      "anchor_type": "lux_plastic_simple",
+      "selectors": [
+        {
+          "part": "LCD1",
+          "source_material": "mat_57",
+          "size": [
+            8.000000953674316,
+            3.6000019907951355,
+            0.15999996662139893
+          ],
+          "report_node_id": "7172"
+        },
+        {
+          "part": "LCD1",
+          "source_material": "mat_51",
+          "size": [
+            8.000000953674316,
+            3.6000019907951355,
+            0.15999996662139893
+          ],
+          "report_node_id": "7177"
+        }
+      ]
+    },
+    {
+      "id": "lcd_frame",
+      "label": "LCD 深色外框",
+      "enabled": true,
+      "anchor_material": "mat_18",
+      "anchor_type": "lux_plastic_simple",
+      "selectors": [
+        {
+          "part": "LCD1",
+          "source_material": "mat_59",
+          "size": [
+            7.140001058578491,
+            2.4300009980797768,
+            1.1400001049041748
+          ],
+          "report_node_id": "7176"
+        },
+        {
+          "part": "LCD1",
+          "source_material": "mat_51",
+          "size": [
+            6.570000886917114,
+            2.500001087784767,
+            0.880000114440918
+          ],
+          "report_node_id": "7178"
+        }
+      ]
+    },
+    {
+      "id": "usb_shell",
+      "label": "USB 外部银灰金属试用",
+      "enabled": true,
+      "anchor_material": "mat_40",
+      "anchor_type": "lux_metal",
+      "selectors": [
+        {
+          "part": "USB1",
+          "source_material": "mat_52",
+          "size": [
+            1.220000982284546,
+            1.4798250198364258,
+            1.4642809629440308
+          ],
+          "report_node_id": "7027"
+        }
+      ]
+    },
+    {
+      "id": "usb_housing",
+      "label": "USB 内部深色结构试用",
+      "enabled": true,
+      "anchor_material": "mat_18",
+      "anchor_type": "lux_plastic_simple",
+      "selectors": [
+        {
+          "part": "USB1",
+          "source_material": "mat_52",
+          "size": [
+            0.43000006675720215,
+            1.2499998807907104,
+            1.0649999752640724
+          ],
+          "report_node_id": "7029"
+        },
+        {
+          "part": "USB1",
+          "source_material": "default",
+          "size": [
+            1.549999713897705,
+            1.1800000667572021,
+            1.0700000040233135
+          ],
+          "report_node_id": "7031"
+        }
+      ]
+    },
+    {
+      "id": "switch_body",
+      "label": "SW1 深色外壳试用",
+      "enabled": true,
+      "anchor_material": "mat_18",
+      "anchor_type": "lux_plastic_simple",
+      "selectors": [
+        {
+          "part": "SW1",
+          "source_material": "mat_53",
+          "size": [
+            0.8000001907348633,
+            0.7999999821186066,
+            0.7600000165402889
+          ],
+          "report_node_id": "7051"
+        }
+      ]
+    },
+    {
+      "id": "ldo_body",
+      "label": "LDO1 深色封装试用",
+      "enabled": true,
+      "anchor_material": "mat_18",
+      "anchor_type": "lux_plastic_simple",
+      "selectors": [
+        {
+          "part": "LDO1",
+          "source_material": "mat_36 #1",
+          "size": [
+            0.15999996662139893,
+            0.30000007152557373,
+            0.11000000251806341
+          ],
+          "report_node_id": "6772"
+        }
+      ]
+    }
+  ],
+  "screen_colors": [
+    {
+      "id": "lcd_glass",
+      "label": "LCD 显示区域底色",
+      "enabled": true,
+      "selector": {
+        "part": "LCD1",
+        "source_material": "mat_58",
+        "size": [
+          6.4400012493133545,
+          1.3900010287761688,
+          0.0
+        ],
+        "report_node_id": "7173"
+      },
+      "expected_rgba": [
+        0.2,
+        0.3,
+        0.5,
+        1.0
+      ],
+      "target_rgba": [
+        0.09,
+        0.15,
+        0.08,
+        1.0
+      ]
+    },
+    {
+      "id": "lcd_active",
+      "label": "LCD 有效显示面",
+      "enabled": true,
+      "selector": {
+        "part": "LCD1",
+        "source_material": "mat_55",
+        "size": [
+          5.570001006126404,
+          1.100001037120819,
+          0.0010001659393310547
+        ],
+        "report_node_id": "7174"
+      },
+      "expected_rgba": [
+        0.2,
+        0.3,
+        0.5,
+        1.0
+      ],
+      "target_rgba": [
+        0.28,
+        0.4,
+        0.2,
+        1.0
+      ]
+    }
+  ]
+}

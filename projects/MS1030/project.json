@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "MS1030",
+  "label": "超声波流量计（项目代号沿用历史）",
+  "scope_path": ["lux_root", "Default", "超声波流量计"],
+  "original_bip": "E:\\work\\keyshot\\超声波流量计\\超声波流量计.bip",
+  "project_specific_operations": true,
+  "note": "旧板专用校准；不是新板默认规则。2026-12-27 最终手工参数已扫描并记录于 material_baseline.json（只读参考）。"
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "note": "初始摄影建议，不直接改渲染分辨率；相机朝向需按实物校准。",
+  "studio_trial": {
+    "lighting_candidates": ["产品", "Product"],
+    "hdri_path": "",
+    "camera_names": ["PCB_AUTO_TOP", "PCB_AUTO_BOTTOM", "PCB_AUTO_HERO"],
+    "environment_name": "PCB_AUTO_STUDIO",
+    "image_style_name": "PCB_AUTO_PREVIEW"
+  },
+  "manual_recommendations": {
+    "hero_focal_length_mm": 85,
+    "hero_azimuth_relative_deg": 30,
+    "hero_elevation_relative_deg": 20,
+    "preview_resolution": [1200, 900],
+    "final_resolution": [3200, 2400],
+    "format": "PNG",
+    "background": "白色或浅灰色",
+    "ground_shadow": true,
+    "ground_reflection": false
+  }
+}

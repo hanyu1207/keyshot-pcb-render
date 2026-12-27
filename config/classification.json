@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "note": "Only candidates; no material changes from classification. A designator identifies family, not its physical subpart.",
+  "families": [
+    {"id":"lcd","label":"显示模块","part_regex":"(?i)LCD[0-9]+"},
+    {"id":"usb","label":"USB 接口","part_regex":"(?i)USB[0-9]+"},
+    {"id":"ldo","label":"稳压器","part_regex":"(?i)LDO[0-9]+"},
+    {"id":"switch","label":"开关","part_regex":"(?i)(?:SW|S)[0-9]+"},
+    {"id":"resistor","label":"电阻","part_regex":"(?i)R[0-9]+"},
+    {"id":"capacitor","label":"电容","part_regex":"(?i)C[0-9]+"},
+    {"id":"diode","label":"二极管／LED（待分型）","part_regex":"(?i)(?:D|LED)[0-9]+"},
+    {"id":"ic","label":"集成电路","part_regex":"(?i)(?:U|IC)[0-9]+"},
+    {"id":"transistor","label":"晶体管","part_regex":"(?i)Q[0-9]+"},
+    {"id":"inductor","label":"电感","part_regex":"(?i)L[0-9]+"},
+    {"id":"crystal","label":"晶振","part_regex":"(?i)(?:Y|X)[0-9]+"},
+    {"id":"connector","label":"连接器","part_regex":"(?i)(?:J|P|CN)[0-9]+"},
+    {"id":"board","label":"PCB 板体候选","part_regex":"(?i)(?:Board|PCB)"},
+    {"id":"surface","label":"板层候选","part_regex":"(?i)(?:Top|Bottom|Solder[_ -]?Mask|Silk[_ -]?Screen)"}
+  ]
+}
