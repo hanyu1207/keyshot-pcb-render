@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "name": "超声波流量计 PCB / 基础视觉预设",
+  "scope_path": [
+    "lux_root",
+    "Default",
+    "超声波流量计"
+  ],
+  "source_report": "PCB_V02_20261221_225913_286027_analysis.json",
+  "lighting_preset": "产品",
+  "style_changes": [
+    {
+      "material": "copper",
+      "enabled": true,
+      "parameter": "roughness",
+      "expected": 0.0,
+      "target": 0.18,
+      "note": "仅减弱镜面反光的试用值，保留当前银灰色。"
+    },
+    {
+      "material": "core",
+      "enabled": true,
+      "parameter": "roughness",
+      "expected": 0.3,
+      "target": 0.35,
+      "note": "轻微提高板体粗糙度的试用值，保留当前绿色。"
+    }
+  ],
+  "known_appearances": [
+    {
+      "material": "copper",
+      "type": "lux_metal",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_metal"
+      ],
+      "count": 1487,
+      "color": [
+        0.5968320369720459,
+        0.6090119481086731,
+        0.627512514591217,
+        1.0
+      ],
+      "roughness": 0.0,
+      "file_stem": "PCB_copper",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "core",
+      "type": "lux_plastic_simple",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_const_color",
+        "lux_plastic_simple"
+      ],
+      "count": 1,
+      "color": [
+        0.0067820074036717415,
+        0.13016532361507416,
+        0.04484429210424423,
+        1.0
+      ],
+      "roughness": 0.30000001192092896,
+      "file_stem": "PCB_core",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_18",
+      "type": "lux_plastic_simple",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_const_color",
+        "lux_plastic_simple"
+      ],
+      "count": 26,
+      "color": [
+        0.015747791156172752,
+        0.015747791156172752,
+        0.015747791156172752,
+        1.0
+      ],
+      "roughness": 0.4000000059604645,
+      "file_stem": "PCB_mat_18",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_19",
+      "type": "lux_metal",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_metal"
+      ],
+      "count": 5,
+      "color": [
+        0.5968320369720459,
+        0.6090119481086731,
+        0.627512514591217,
+        1.0
+      ],
+      "roughness": 0.25,
+      "file_stem": "PCB_mat_19",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_23",
+      "type": "lux_plastic_simple",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_const_color",
+        "lux_plastic_simple"
+      ],
+      "count": 50,
+      "color": [
+        0.03543252870440483,
+        0.03543252870440483,
+        0.03543252870440483,
+        1.0
+      ],
+      "roughness": 0.44999998807907104,
+      "file_stem": "PCB_mat_23",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_24",
+      "type": "lux_plastic_simple",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_const_color",
+        "lux_plastic_simple"
+      ],
+      "count": 50,
+      "color": [
+        0.48179933428764343,
+        0.36472129821777344,
+        0.2177777737379074,
+        1.0
+      ],
+      "roughness": 0.3499999940395355,
+      "file_stem": "PCB_mat_24",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_26",
+      "type": "lux_metal",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_metal"
+      ],
+      "count": 1,
+      "color": [
+        0.5968320369720459,
+        0.6090119481086731,
+        0.627512514591217,
+        1.0
+      ],
+      "roughness": 0.25,
+      "file_stem": "PCB_mat_26",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_26 #1",
+      "type": "lux_plastic_simple",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_const_color",
+        "lux_plastic_simple"
+      ],
+      "count": 2,
+      "color": [
+        0.021053442731499672,
+        0.021053442731499672,
+        0.021053442731499672,
+        1.0
+      ],
+      "roughness": 0.4000000059604645,
+      "file_stem": "PCB_mat_26_variant_1",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_28",
+      "type": "lux_metal",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_metal"
+      ],
+      "count": 3,
+      "color": [
+        0.5968320369720459,
+        0.6090119481086731,
+        0.627512514591217,
+        1.0
+      ],
+      "roughness": 0.25,
+      "file_stem": "PCB_mat_28",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_33",
+      "type": "lux_plastic_simple",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_const_color",
+        "lux_plastic_simple"
+      ],
+      "count": 2,
+      "color": [
+        0.021053442731499672,
+        0.021053442731499672,
+        0.021053442731499672,
+        1.0
+      ],
+      "roughness": 0.4000000059604645,
+      "file_stem": "PCB_mat_33",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_36",
+      "type": "lux_metal",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_metal"
+      ],
+      "count": 12,
+      "color": [
+        0.5263360738754272,
+        0.5377777814865112,
+        0.5669204592704773,
+        1.0
+      ],
+      "roughness": 0.25,
+      "file_stem": "PCB_mat_36",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_37",
+      "type": "lux_plastic_simple",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_const_color",
+        "lux_plastic_simple"
+      ],
+      "count": 3,
+      "color": [
+        0.6151480674743652,
+        0.6151480674743652,
+        0.6151480674743652,
+        1.0
+      ],
+      "roughness": 0.25,
+      "file_stem": "PCB_mat_37",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_38",
+      "type": "lux_plastic_simple",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_const_color",
+        "lux_plastic_simple"
+      ],
+      "count": 5,
+      "color": [
+        0.7994464039802551,
+        0.7785467505455017,
+        0.7175086736679077,
+        1.0
+      ],
+      "roughness": 0.25,
+      "file_stem": "PCB_mat_38",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "mat_40",
+      "type": "lux_metal",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_metal"
+      ],
+      "count": 6,
+      "color": [
+        0.5263360738754272,
+        0.5377777814865112,
+        0.5669204592704773,
+        1.0
+      ],
+      "roughness": 0.20000000298023224,
+      "file_stem": "PCB_mat_40",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    },
+    {
+      "material": "silk_t",
+      "type": "lux_diffuse",
+      "node_types": [
+        "__root",
+        "lux_const_color",
+        "lux_diffuse"
+      ],
+      "count": 658,
+      "color": [
+        0.8711110949516296,
+        0.8711110949516296,
+        0.8420761227607727,
+        1.0
+      ],
+      "roughness": 0.0,
+      "file_stem": "PCB_silk_t",
+      "note": "现有已读取的场景外观；未确认实际物理材料。"
+    }
+  ],
+  "unresolved": [
+    {
+      "material": "default",
+      "count": 53,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_20",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_21",
+      "count": 3,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_22",
+      "count": 16,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_25",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_27",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_29",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_30",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_31",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_32",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_35",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_36 #1",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_39",
+      "count": 3,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_42",
+      "count": 4,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_43",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_44",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_45",
+      "count": 2,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_46",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_47",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_48",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_49",
+      "count": 2,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_50",
+      "count": 2,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_51",
+      "count": 6,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_52",
+      "count": 2,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_53",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_55",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_56",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_57",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_58",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "mat_59",
+      "count": 1,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    },
+    {
+      "material": "solder_b",
+      "count": 2,
+      "reason": "蓝色漫反射候选占位；需结合几何/外观识别"
+    }
+  ]
+}
